@@ -1,6 +1,6 @@
 # <a href="https://github.com/KentoNishi/awesome-all-you-need-papers">Awesome <u><strong><i>"all you need"</i></strong></u> papers</a>
 
-![Last Added](https://img.shields.io/badge/Last%20Added-2026--11--24-informational)
+![Last Added](https://img.shields.io/badge/Last%20Added-2026--11--25-informational)
 [![Update Paper List](https://github.com/KentoNishi/awesome-all-you-need-papers/actions/workflows/update.yaml/badge.svg)](https://github.com/KentoNishi/awesome-all-you-need-papers/actions/workflows/update.yaml)
 
 ## About
@@ -736,7 +736,7 @@ This repository is a list of all "all you need" papers. The list is updated dail
 | [Identity is All You Need.](https://www.researchgate.net/publication/405170504_Identity_is_All_You_Need) | Ahri Steele | 2026-05-22 |
 | [Names Are All You Need: Effective and Safe Regression Test Selection for Python](http://arxiv.org/abs/2605.25356v1) | You Wang et al. | 2026-05-25 |
 | [PhyPush: One Push is All You Need for Sensorless Physical Property Estimation with Physics-Guided Transformers](http://arxiv.org/abs/2605.26284v2) | Koyo Fujii et al. | 2026-05-25 |
-| [Prompting Is All You Need: Multi-view Prompting Large Language Models for Aspect-Based Sentiment Analysis](http://arxiv.org/abs/2605.28058v1) | Nils Constantin Hellwig et al. | 2026-05-27 |
+| [Prompting Is All You Need: Multi-view Prompting Large Language Models for Aspect-Based Sentiment Analysis](http://arxiv.org/abs/2605.28058v2) | Nils Constantin Hellwig et al. | 2026-05-27 |
 | [FP8 is All You Need (Part 1): Debunking Hardware FP64 as the HPC Holy Grail (Sep 3rd version)](http://arxiv.org/abs/2606.06510v4) | Satoshi Matsuoka | 2026-05-28 |
 | [FP8 is All You Need (Part 2): Full-FP64 3-D FFT on FP8-Generation Tensor CoresThe Integer-Epilogue Wall and the Minimal Hardware That Would Remove It](http://arxiv.org/abs/2606.23698v3) | Satoshi Matsuoka | 2026-05-28 |
 | [IP-Adapter Is All You Need: Towards Fine-Tuning-Free Diffusion-Based Talking Face Generation](http://arxiv.org/abs/2605.30230v1) | Hao Wu et al. | 2026-05-28 |
@@ -821,9 +821,12 @@ This repository is a list of all "all you need" papers. The list is updated dail
 | [Memory Safety Isn't All You Need: Code Reuse Attacks in Memory Safe Languages](http://arxiv.org/abs/2611.18910v1) | Eric Cornelissen et al. | 2026-11-13 |
 | [Pixel is All You Need](http://arxiv.org/abs/2611.22820v2) | Jie Chu et al. | 2026-11-17 |
 | [Finetuning VLAs for Dexterous Manipulation: The Right Checkpoint Is All You Need](http://arxiv.org/abs/2611.23676v1) | Artur Kuramshin et al. | 2026-11-18 |
+| [Recalibration with Reasoning Priors is all you need for reliable Time-Series Anomaly Detection](http://arxiv.org/abs/2611.35009v1) | Ashish Mishra et al. | 2026-11-20 |
 | [Solving the pre-image problem in kernel PCA: The reproducing property is all you need](http://arxiv.org/abs/2611.27718v1) | Joel-Pascal Ntwali N'konzi et al. | 2026-11-20 |
 | [Face Is Not All You Need: MIME Benchmark for Incomplete Multimodal Emotion Recognition](http://arxiv.org/abs/2611.30288v1) | Yuxin Jia et al. | 2026-11-23 |
 | [Attestation is All You Need: Toward a Zero-Trust Architecture for HPC AI Agents](http://arxiv.org/abs/2611.32958v1) | Jie Li et al. | 2026-11-24 |
+| [Gaussian Is All You Need: Renyi Optimizers and Optical Channel Simulation](http://arxiv.org/abs/2611.33955v1) | Yuan Gao et al. | 2026-11-25 |
+| [Triangles Are All You Need: Subcubic Protein Structure Prediction with TriHyena](http://arxiv.org/abs/2611.35055v1) | Alireza Moradzadeh et al. | 2026-11-25 |
 
 
 ## FAQ
