@@ -1,6 +1,6 @@
 # <a href="https://github.com/KentoNishi/awesome-all-you-need-papers">Awesome <u><strong><i>"all you need"</i></strong></u> papers</a>
 
-![Last Added](https://img.shields.io/badge/Last%20Added-2026--12--01-informational)
+![Last Added](https://img.shields.io/badge/Last%20Added-2026--12--05-informational)
 [![Update Paper List](https://github.com/KentoNishi/awesome-all-you-need-papers/actions/workflows/update.yaml/badge.svg)](https://github.com/KentoNishi/awesome-all-you-need-papers/actions/workflows/update.yaml)
 
 ## About
@@ -453,7 +453,7 @@ This repository is a list of all "all you need" papers. The list is updated dail
 | [Dying Clusters Is All You Need -- Deep Clustering With an Unknown Number of Clusters](http://arxiv.org/abs/2410.09491v1) | Collin Leiber et al. | 2024-10-12 |
 | [Reddit is all you need: Authorship profiling for Romanian](http://arxiv.org/abs/2410.09907v2) | Ecaterina Ştefănescu et al. | 2024-10-13 |
 | [Position Specific Scoring Is All You Need? Revisiting Protein Sequence Classification Tasks](http://arxiv.org/abs/2410.12655v1) | Sarwan Ali et al. | 2024-10-16 |
-| [Efficient Deep Learning Board: Training Feedback Is Not All You Need](http://arxiv.org/abs/2410.14743v1) | Lina Gong et al. | 2024-10-17 |
+| [Efficient Deep Learning Board: Training Feedback Is Not All You Need](http://arxiv.org/abs/2410.14743v2) | Lina Gong et al. | 2024-10-17 |
 | [Good Parenting is all you need -- Multi-agentic LLM Hallucination Mitigation](http://arxiv.org/abs/2410.14262v3) | Ted Kwartler et al. | 2024-10-18 |
 | [All You Need is an Improving Column: Enhancing Column Generation for Parallel Machine Scheduling via Transformers](http://arxiv.org/abs/2410.15601v1) | Amira Hijazi et al. | 2024-10-21 |
 | [Towards Active Participant Centric Vertical Federated Learning: Some Representations May Be All You Need](http://arxiv.org/abs/2410.17648v2) | Jon Irureta et al. | 2024-10-23 |
@@ -830,6 +830,8 @@ This repository is a list of all "all you need" papers. The list is updated dail
 | [Is Endpoint Matching All You Need for Lane Topology Reasoning?](http://arxiv.org/abs/2611.41044v1) | Kyungmin Kim et al. | 2026-11-30 |
 | [CXL Is All You Need for Real-Time Quantum Error Correction](http://arxiv.org/abs/2612.00193v1) | Emmanouil Giortamis et al. | 2026-11-30 |
 | [GOCS: Gradient Backpropagation of One Chunk is All You Need for Streaming Video Generation](http://arxiv.org/abs/2612.01998v1) | Xingyu Zhang et al. | 2026-12-01 |
+| [One Look Is All You Need: Robot Manipulation Without Memorization, 93.8\% on LIBERO-PRO](http://arxiv.org/abs/2612.08663v1) | Aarav Jaisingh | 2026-12-05 |
+| [Preconditioning and Momentum Are All You Need for High-dimensional Linear Regression](http://arxiv.org/abs/2612.08755v1) | Haiyuan Wan et al. | 2026-12-05 |
 
 
 ## FAQ
