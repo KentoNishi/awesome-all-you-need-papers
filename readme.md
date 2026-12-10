@@ -1,6 +1,6 @@
 # <a href="https://github.com/KentoNishi/awesome-all-you-need-papers">Awesome <u><strong><i>"all you need"</i></strong></u> papers</a>
 
-![Last Added](https://img.shields.io/badge/Last%20Added-2026--12--05-informational)
+![Last Added](https://img.shields.io/badge/Last%20Added-2026--12--08-informational)
 [![Update Paper List](https://github.com/KentoNishi/awesome-all-you-need-papers/actions/workflows/update.yaml/badge.svg)](https://github.com/KentoNishi/awesome-all-you-need-papers/actions/workflows/update.yaml)
 
 ## About
@@ -705,7 +705,7 @@ This repository is a list of all "all you need" papers. The list is updated dail
 | [Simple is Better: Multiplication May Be All You Need for LLM Request Scheduling](http://arxiv.org/abs/2603.15202v3) | Dingyan Zhang et al. | 2026-03-16 |
 | [EMA Is Not All You Need: Mapping the Boundary Between Structure and Content in Recurrent Context](http://arxiv.org/abs/2604.08556v1) | Arth Singh | 2026-03-17 |
 | [The Residual Stream Is All You Need: On the Redundancy of the KV Cache in Transformer Inference](http://arxiv.org/abs/2603.19664v1) | Kaleem Ullah Qasim et al. | 2026-03-20 |
-| [Compression is all you need: Modeling Mathematics](http://arxiv.org/abs/2603.20396v1) | Vitaly Aksenov et al. | 2026-03-20 |
+| [Compression is all you need: Modeling Mathematics](http://arxiv.org/abs/2603.20396v2) | Vitaly Aksenov et al. | 2026-03-20 |
 | [SparseDriveV2: Scoring is All You Need for End-to-End Autonomous Driving](http://arxiv.org/abs/2603.29163v1) | Wenchao Sun et al. | 2026-03-31 |
 | [Internal APIs Are All You Need: Shadow APIs, Shared Discovery, and the Case Against Browser-First Agent Architectures](http://arxiv.org/abs/2604.00694v1) | Lewis Tham et al. | 2026-04-01 |
 | [Sequential Sampling for Binary Classification: Two LLMs are (Almost) All You Need](http://arxiv.org/abs/2604.01086v3) | Guokai Li et al. | 2026-04-01 |
@@ -818,6 +818,7 @@ This repository is a list of all "all you need" papers. The list is updated dail
 | [Noncrossing is All You Need: Beyond Identical Delay Functions in Online Matching with Delays on General Metrics](http://arxiv.org/abs/2611.05769v1) | Yossi Azar et al. | 2026-11-04 |
 | [On the Few-Shot Adaptation of Vision-Language Models: A Few Gradient Signs Are All You Need](http://arxiv.org/abs/2611.08800v1) | Nairouz Mrabah et al. | 2026-11-05 |
 | [An LLM Is All You Need: Data-Efficient Adaptation to Full-Duplex, Word-Level Spoken Dialogue](http://arxiv.org/abs/2611.14774v1) | Tairan Chen et al. | 2026-11-10 |
+| [Line Connectivity Is All You Need to Compile Quantum Conditionals](http://arxiv.org/abs/2612.11763v1) | John Zhuoyang Ye et al. | 2026-11-13 |
 | [Memory Safety Isn't All You Need: Code Reuse Attacks in Memory Safe Languages](http://arxiv.org/abs/2611.18910v1) | Eric Cornelissen et al. | 2026-11-13 |
 | [Pixel is All You Need](http://arxiv.org/abs/2611.22820v2) | Jie Chu et al. | 2026-11-17 |
 | [Finetuning VLAs for Dexterous Manipulation: The Right Checkpoint Is All You Need](http://arxiv.org/abs/2611.23676v1) | Artur Kuramshin et al. | 2026-11-18 |
@@ -832,6 +833,7 @@ This repository is a list of all "all you need" papers. The list is updated dail
 | [GOCS: Gradient Backpropagation of One Chunk is All You Need for Streaming Video Generation](http://arxiv.org/abs/2612.01998v1) | Xingyu Zhang et al. | 2026-12-01 |
 | [One Look Is All You Need: Robot Manipulation Without Memorization, 93.8\% on LIBERO-PRO](http://arxiv.org/abs/2612.08663v1) | Aarav Jaisingh | 2026-12-05 |
 | [Preconditioning and Momentum Are All You Need for High-dimensional Linear Regression](http://arxiv.org/abs/2612.08755v1) | Haiyuan Wan et al. | 2026-12-05 |
+| [One Perturbation Is All You Need: Universal Test-Time Defense for CLIP via Prototype-Guided Bidirectional Optimization](http://arxiv.org/abs/2612.13157v1) | Zekun Li et al. | 2026-12-08 |
 
 
 ## FAQ
