@@ -1,6 +1,6 @@
 # <a href="https://github.com/KentoNishi/awesome-all-you-need-papers">Awesome <u><strong><i>"all you need"</i></strong></u> papers</a>
 
-![Last Added](https://img.shields.io/badge/Last%20Added-2026--12--08-informational)
+![Last Added](https://img.shields.io/badge/Last%20Added-2026--12--10-informational)
 [![Update Paper List](https://github.com/KentoNishi/awesome-all-you-need-papers/actions/workflows/update.yaml/badge.svg)](https://github.com/KentoNishi/awesome-all-you-need-papers/actions/workflows/update.yaml)
 
 ## About
@@ -834,6 +834,7 @@ This repository is a list of all "all you need" papers. The list is updated dail
 | [One Look Is All You Need: Robot Manipulation Without Memorization, 93.8\% on LIBERO-PRO](http://arxiv.org/abs/2612.08663v1) | Aarav Jaisingh | 2026-12-05 |
 | [Preconditioning and Momentum Are All You Need for High-dimensional Linear Regression](http://arxiv.org/abs/2612.08755v1) | Haiyuan Wan et al. | 2026-12-05 |
 | [One Perturbation Is All You Need: Universal Test-Time Defense for CLIP via Prototype-Guided Bidirectional Optimization](http://arxiv.org/abs/2612.13157v1) | Zekun Li et al. | 2026-12-08 |
+| [A Judge Is All You Need: Adding Control to Editing Models without Paired Data](http://arxiv.org/abs/2612.17229v1) | Chen Liu et al. | 2026-12-10 |
 
 
 ## FAQ
