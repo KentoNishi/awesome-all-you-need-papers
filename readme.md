@@ -835,6 +835,7 @@ This repository is a list of all "all you need" papers. The list is updated dail
 | [Preconditioning and Momentum Are All You Need for High-dimensional Linear Regression](http://arxiv.org/abs/2612.08755v1) | Haiyuan Wan et al. | 2026-12-05 |
 | [One Perturbation Is All You Need: Universal Test-Time Defense for CLIP via Prototype-Guided Bidirectional Optimization](http://arxiv.org/abs/2612.13157v1) | Zekun Li et al. | 2026-12-08 |
 | [A Judge Is All You Need: Adding Control to Editing Models without Paired Data](http://arxiv.org/abs/2612.17229v1) | Chen Liu et al. | 2026-12-10 |
+| [Scaling Backward-Differentiable Beam Dynamics Simulations with the Adjoint Method: Reversibility Is All You Need](http://arxiv.org/abs/2612.17314v1) | Axel Huebl et al. | 2026-12-10 |
 
 
 ## FAQ
