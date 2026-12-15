@@ -1,6 +1,6 @@
 # <a href="https://github.com/KentoNishi/awesome-all-you-need-papers">Awesome <u><strong><i>"all you need"</i></strong></u> papers</a>
 
-![Last Added](https://img.shields.io/badge/Last%20Added-2026--12--10-informational)
+![Last Added](https://img.shields.io/badge/Last%20Added-2026--12--14-informational)
 [![Update Paper List](https://github.com/KentoNishi/awesome-all-you-need-papers/actions/workflows/update.yaml/badge.svg)](https://github.com/KentoNishi/awesome-all-you-need-papers/actions/workflows/update.yaml)
 
 ## About
@@ -820,7 +820,7 @@ This repository is a list of all "all you need" papers. The list is updated dail
 | [An LLM Is All You Need: Data-Efficient Adaptation to Full-Duplex, Word-Level Spoken Dialogue](http://arxiv.org/abs/2611.14774v1) | Tairan Chen et al. | 2026-11-10 |
 | [Line Connectivity Is All You Need to Compile Quantum Conditionals](http://arxiv.org/abs/2612.11763v1) | John Zhuoyang Ye et al. | 2026-11-13 |
 | [Memory Safety Isn't All You Need: Code Reuse Attacks in Memory Safe Languages](http://arxiv.org/abs/2611.18910v1) | Eric Cornelissen et al. | 2026-11-13 |
-| [Pixel is All You Need](http://arxiv.org/abs/2611.22820v2) | Jie Chu et al. | 2026-11-17 |
+| [Pixel is All You Need](http://arxiv.org/abs/2611.22820v3) | Jie Chu et al. | 2026-11-17 |
 | [Finetuning VLAs for Dexterous Manipulation: The Right Checkpoint Is All You Need](http://arxiv.org/abs/2611.23676v1) | Artur Kuramshin et al. | 2026-11-18 |
 | [Recalibration with Reasoning Priors is all you need for reliable Time-Series Anomaly Detection](http://arxiv.org/abs/2611.35009v1) | Ashish Mishra et al. | 2026-11-20 |
 | [Solving the pre-image problem in kernel PCA: The reproducing property is all you need](http://arxiv.org/abs/2611.27718v1) | Joel-Pascal Ntwali N'konzi et al. | 2026-11-20 |
@@ -832,10 +832,14 @@ This repository is a list of all "all you need" papers. The list is updated dail
 | [CXL Is All You Need for Real-Time Quantum Error Correction](http://arxiv.org/abs/2612.00193v1) | Emmanouil Giortamis et al. | 2026-11-30 |
 | [GOCS: Gradient Backpropagation of One Chunk is All You Need for Streaming Video Generation](http://arxiv.org/abs/2612.01998v1) | Xingyu Zhang et al. | 2026-12-01 |
 | [One Look Is All You Need: Robot Manipulation Without Memorization, 93.8\% on LIBERO-PRO](http://arxiv.org/abs/2612.08663v1) | Aarav Jaisingh | 2026-12-05 |
-| [Preconditioning and Momentum Are All You Need for High-dimensional Linear Regression](http://arxiv.org/abs/2612.08755v1) | Haiyuan Wan et al. | 2026-12-05 |
+| [Preconditioning and Momentum Are All You Need for High-dimensional Linear Regression](http://arxiv.org/abs/2612.08755v2) | Haiyuan Wan et al. | 2026-12-05 |
 | [One Perturbation Is All You Need: Universal Test-Time Defense for CLIP via Prototype-Guided Bidirectional Optimization](http://arxiv.org/abs/2612.13157v1) | Zekun Li et al. | 2026-12-08 |
 | [A Judge Is All You Need: Adding Control to Editing Models without Paired Data](http://arxiv.org/abs/2612.17229v1) | Chen Liu et al. | 2026-12-10 |
 | [Scaling Backward-Differentiable Beam Dynamics Simulations with the Adjoint Method: Reversibility Is All You Need](http://arxiv.org/abs/2612.17314v1) | Axel Huebl et al. | 2026-12-10 |
+| [Heterodyne Is All You Need: Optimal and Robust Single-Copy Non-Adaptive Gaussian State Learning](http://arxiv.org/abs/2612.18669v1) | Bo-Syun Pan et al. | 2026-12-11 |
+| [Pose Is Not All You Need: Task-Adaptive Perception Routing and Conformal Distillation for Animal Behavior](http://arxiv.org/abs/2612.20160v1) | Chen Yang | 2026-12-12 |
+| ["Subtask Is All You Need" (and some more): A Subtask-Conditioned Control DiT for Robot Manipulation on VLABench](http://arxiv.org/abs/2612.20742v1) | Amrit Lal Singh et al. | 2026-12-13 |
+| [360$^\circ$-JEPA: Latent Prediction Is All You Need](http://arxiv.org/abs/2612.22573v1) | Yao Zhang et al. | 2026-12-14 |
 
 
 ## FAQ
