@@ -1,6 +1,6 @@
 # <a href="https://github.com/KentoNishi/awesome-all-you-need-papers">Awesome <u><strong><i>"all you need"</i></strong></u> papers</a>
 
-![Last Added](https://img.shields.io/badge/Last%20Added-2026--12--14-informational)
+![Last Added](https://img.shields.io/badge/Last%20Added-2026--12--15-informational)
 [![Update Paper List](https://github.com/KentoNishi/awesome-all-you-need-papers/actions/workflows/update.yaml/badge.svg)](https://github.com/KentoNishi/awesome-all-you-need-papers/actions/workflows/update.yaml)
 
 ## About
@@ -839,7 +839,8 @@ This repository is a list of all "all you need" papers. The list is updated dail
 | [Heterodyne Is All You Need: Optimal and Robust Single-Copy Non-Adaptive Gaussian State Learning](http://arxiv.org/abs/2612.18669v1) | Bo-Syun Pan et al. | 2026-12-11 |
 | [Pose Is Not All You Need: Task-Adaptive Perception Routing and Conformal Distillation for Animal Behavior](http://arxiv.org/abs/2612.20160v1) | Chen Yang | 2026-12-12 |
 | ["Subtask Is All You Need" (and some more): A Subtask-Conditioned Control DiT for Robot Manipulation on VLABench](http://arxiv.org/abs/2612.20742v1) | Amrit Lal Singh et al. | 2026-12-13 |
-| [360$^\circ$-JEPA: Latent Prediction Is All You Need](http://arxiv.org/abs/2612.22573v1) | Yao Zhang et al. | 2026-12-14 |
+| [360$^\circ$-JEPA: Latent Prediction Is All You Need](http://arxiv.org/abs/2612.22573v2) | Yao Zhang et al. | 2026-12-14 |
+| [Camera is All You Need: Teaching VLA Contact-rich Manipulation without Force Sensors](http://arxiv.org/abs/2612.24864v1) | Wenrui Xie et al. | 2026-12-15 |
 
 
 ## FAQ
