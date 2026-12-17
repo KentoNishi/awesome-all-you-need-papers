@@ -1,6 +1,6 @@
 # <a href="https://github.com/KentoNishi/awesome-all-you-need-papers">Awesome <u><strong><i>"all you need"</i></strong></u> papers</a>
 
-![Last Added](https://img.shields.io/badge/Last%20Added-2026--12--15-informational)
+![Last Added](https://img.shields.io/badge/Last%20Added-2026--12--16-informational)
 [![Update Paper List](https://github.com/KentoNishi/awesome-all-you-need-papers/actions/workflows/update.yaml/badge.svg)](https://github.com/KentoNishi/awesome-all-you-need-papers/actions/workflows/update.yaml)
 
 ## About
@@ -819,7 +819,7 @@ This repository is a list of all "all you need" papers. The list is updated dail
 | [On the Few-Shot Adaptation of Vision-Language Models: A Few Gradient Signs Are All You Need](http://arxiv.org/abs/2611.08800v1) | Nairouz Mrabah et al. | 2026-11-05 |
 | [An LLM Is All You Need: Data-Efficient Adaptation to Full-Duplex, Word-Level Spoken Dialogue](http://arxiv.org/abs/2611.14774v1) | Tairan Chen et al. | 2026-11-10 |
 | [Line Connectivity Is All You Need to Compile Quantum Conditionals](http://arxiv.org/abs/2612.11763v1) | John Zhuoyang Ye et al. | 2026-11-13 |
-| [Memory Safety Isn't All You Need: Code Reuse Attacks in Memory Safe Languages](http://arxiv.org/abs/2611.18910v1) | Eric Cornelissen et al. | 2026-11-13 |
+| [Memory Safety Isn't All You Need: Code Reuse Attacks in Memory-Safe Languages](http://arxiv.org/abs/2611.18910v2) | Eric Cornelissen et al. | 2026-11-13 |
 | [Pixel is All You Need](http://arxiv.org/abs/2611.22820v3) | Jie Chu et al. | 2026-11-17 |
 | [Finetuning VLAs for Dexterous Manipulation: The Right Checkpoint Is All You Need](http://arxiv.org/abs/2611.23676v1) | Artur Kuramshin et al. | 2026-11-18 |
 | [Recalibration with Reasoning Priors is all you need for reliable Time-Series Anomaly Detection](http://arxiv.org/abs/2611.35009v1) | Ashish Mishra et al. | 2026-11-20 |
@@ -841,6 +841,8 @@ This repository is a list of all "all you need" papers. The list is updated dail
 | ["Subtask Is All You Need" (and some more): A Subtask-Conditioned Control DiT for Robot Manipulation on VLABench](http://arxiv.org/abs/2612.20742v1) | Amrit Lal Singh et al. | 2026-12-13 |
 | [360$^\circ$-JEPA: Latent Prediction Is All You Need](http://arxiv.org/abs/2612.22573v2) | Yao Zhang et al. | 2026-12-14 |
 | [Camera is All You Need: Teaching VLA Contact-rich Manipulation without Force Sensors](http://arxiv.org/abs/2612.24864v1) | Wenrui Xie et al. | 2026-12-15 |
+| [Damage Is All You Need: Mechanism-Informed Decision Optimization under Aggregate Observability in ARAM](http://arxiv.org/abs/2612.25950v1) | Shixun Ji | 2026-12-16 |
+| [Reward is All You Need for Adversarial Evaluation and Hardening of Agentic AI Systems](http://arxiv.org/abs/2612.26283v1) | Ilias Tsingenopoulos et al. | 2026-12-16 |
 
 
 ## FAQ
