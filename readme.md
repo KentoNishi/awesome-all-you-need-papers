@@ -838,7 +838,7 @@ This repository is a list of all "all you need" papers. The list is updated dail
 | [Scaling Backward-Differentiable Beam Dynamics Simulations with the Adjoint Method: Reversibility Is All You Need](http://arxiv.org/abs/2612.17314v1) | Axel Huebl et al. | 2026-12-10 |
 | [Heterodyne Is All You Need: Optimal and Robust Single-Copy Non-Adaptive Gaussian State Learning](http://arxiv.org/abs/2612.18669v1) | Bo-Syun Pan et al. | 2026-12-11 |
 | [Pose Is Not All You Need: Task-Adaptive Perception Routing and Conformal Distillation for Animal Behavior](http://arxiv.org/abs/2612.20160v1) | Chen Yang | 2026-12-12 |
-| ["Subtask Is All You Need" (and some more): A Subtask-Conditioned Control DiT for Robot Manipulation on VLABench](http://arxiv.org/abs/2612.20742v1) | Amrit Lal Singh et al. | 2026-12-13 |
+| ["Subtask Is All You Need" (and some more): A Subtask-Conditioned Control DiT for Robot Manipulation on VLABench](http://arxiv.org/abs/2612.20742v2) | Amrit Lal Singh et al. | 2026-12-13 |
 | [360$^\circ$-JEPA: Latent Prediction Is All You Need](http://arxiv.org/abs/2612.22573v2) | Yao Zhang et al. | 2026-12-14 |
 | [Camera is All You Need: Teaching VLA Contact-rich Manipulation without Force Sensors](http://arxiv.org/abs/2612.24864v1) | Wenrui Xie et al. | 2026-12-15 |
 | [Damage Is All You Need: Mechanism-Informed Decision Optimization under Aggregate Observability in ARAM](http://arxiv.org/abs/2612.25950v1) | Shixun Ji | 2026-12-16 |
