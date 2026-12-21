@@ -1,6 +1,6 @@
 # <a href="https://github.com/KentoNishi/awesome-all-you-need-papers">Awesome <u><strong><i>"all you need"</i></strong></u> papers</a>
 
-![Last Added](https://img.shields.io/badge/Last%20Added-2026--12--16-informational)
+![Last Added](https://img.shields.io/badge/Last%20Added-2026--12--18-informational)
 [![Update Paper List](https://github.com/KentoNishi/awesome-all-you-need-papers/actions/workflows/update.yaml/badge.svg)](https://github.com/KentoNishi/awesome-all-you-need-papers/actions/workflows/update.yaml)
 
 ## About
@@ -843,6 +843,9 @@ This repository is a list of all "all you need" papers. The list is updated dail
 | [Camera is All You Need: Teaching VLA Contact-rich Manipulation without Force Sensors](http://arxiv.org/abs/2612.24864v1) | Wenrui Xie et al. | 2026-12-15 |
 | [Damage Is All You Need: Mechanism-Informed Decision Optimization under Aggregate Observability in ARAM](http://arxiv.org/abs/2612.25950v1) | Shixun Ji | 2026-12-16 |
 | [Reward is All You Need for Adversarial Evaluation and Hardening of Agentic AI Systems](http://arxiv.org/abs/2612.26283v1) | Ilias Tsingenopoulos et al. | 2026-12-16 |
+| [TacMimic: Tactile-Aware World Model Is All You Need for Dexterous Hand-Object Tracking Control](http://arxiv.org/abs/2612.30622v1) | Zhaoyang Liu et al. | 2026-12-18 |
+| [A Tiny Head Is All You Need: Quality Estimation Head for Frozen LLMs](http://arxiv.org/abs/2612.30741v1) | Tu Anh Dinh et al. | 2026-12-18 |
+| [A Single Label is All You Need: Density-based Label Propagation on Vision Transformer Embeddings](http://arxiv.org/abs/2612.30763v1) | Sebastian Salwig et al. | 2026-12-18 |
 
 
 ## FAQ
