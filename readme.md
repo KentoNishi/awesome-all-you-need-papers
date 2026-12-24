@@ -850,7 +850,7 @@ This repository is a list of all "all you need" papers. The list is updated dail
 | [Topology Is All You Need in Latent Spaces: Exact Predictive Shape from Hamiltonian Rollouts to Zeta Arithmetic](http://arxiv.org/abs/2612.32411v1) | Teerth Sharma et al. | 2026-12-19 |
 | [Logo Is All You Need? Shortcut Learning and Score Inflation in Preference-Tuned Video Evaluators](http://arxiv.org/abs/2612.33148v1) | Qinglin Zeng et al. | 2026-12-20 |
 | [Linear Attention Is Not All You Need: Rethinking Field Memory for Stochastic PDEs](http://arxiv.org/abs/2612.33829v1) | Bingcheng Hu et al. | 2026-12-21 |
-| [INT4 Is All You Need: A Unified Theory of Computing](http://arxiv.org/abs/2612.34098v2) | Keyao Zhang | 2026-12-21 |
+| [INT4 Is All You Need: A Unified Theory of Computing](http://arxiv.org/abs/2612.34098v3) | Keyao Zhang | 2026-12-21 |
 | [StreamingRUA: Physical Choices Are All You Need for Streaming Robot-Use Agents](http://arxiv.org/abs/2612.37232v1) | Ruotong Wang | 2026-12-22 |
 
 
