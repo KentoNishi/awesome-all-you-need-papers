@@ -1,6 +1,6 @@
 # <a href="https://github.com/KentoNishi/awesome-all-you-need-papers">Awesome <u><strong><i>"all you need"</i></strong></u> papers</a>
 
-![Last Added](https://img.shields.io/badge/Last%20Added-2026--12--24-informational)
+![Last Added](https://img.shields.io/badge/Last%20Added-2026--12--28-informational)
 [![Update Paper List](https://github.com/KentoNishi/awesome-all-you-need-papers/actions/workflows/update.yaml/badge.svg)](https://github.com/KentoNishi/awesome-all-you-need-papers/actions/workflows/update.yaml)
 
 ## About
@@ -323,7 +323,7 @@ This repository is a list of all "all you need" papers. The list is updated dail
 | [The Counterattack of CNNs in Self-Supervised Learning: Larger Kernel Size might be All You Need](http://arxiv.org/abs/2312.05695v2) | Tianjin Huang et al. | 2023-12-09 |
 | [CONFORM: Contrast is All You Need For High-Fidelity Text-to-Image Diffusion Models](http://arxiv.org/abs/2312.06059v1) | Tuna Han Salih Meral et al. | 2023-12-11 |
 | [Image is All You Need to Empower Large-scale Diffusion Models for In-Domain Generation](http://arxiv.org/abs/2312.08195v2) | Pu Cao et al. | 2023-12-13 |
-| [Multi-Modality is All You Need for Transferable Recommender Systems](http://arxiv.org/abs/2312.09602v2) | Youhua Li et al. | 2023-12-15 |
+| [Multi-Modality is All You Need for Transferable Recommender Systems](http://arxiv.org/abs/2312.09602v3) | Youhua Li et al. | 2023-12-15 |
 | [Scaling Compute Is Not All You Need for Adversarial Robustness](http://arxiv.org/abs/2312.13131v1) | Edoardo Debenedetti et al. | 2023-12-20 |
 | [Scaling Is All You Need: Autonomous Driving with JAX-Accelerated Reinforcement Learning](http://arxiv.org/abs/2312.15122v4) | Moritz Harmel et al. | 2023-12-23 |
 | [Chatbot is Not All You Need: Information-rich Prompting for More Realistic Responses](http://arxiv.org/abs/2312.16233v1) | Seokhoon Jeong et al. | 2023-12-25 |
@@ -838,8 +838,8 @@ This repository is a list of all "all you need" papers. The list is updated dail
 | [Scaling Backward-Differentiable Beam Dynamics Simulations with the Adjoint Method: Reversibility Is All You Need](http://arxiv.org/abs/2612.17314v2) | Axel Huebl et al. | 2026-12-10 |
 | [Heterodyne Is All You Need: Optimal and Robust Single-Copy Non-Adaptive Gaussian State Learning](http://arxiv.org/abs/2612.18669v1) | Bo-Syun Pan et al. | 2026-12-11 |
 | [Pose Is Not All You Need: Task-Adaptive Perception Routing and Conformal Distillation for Animal Behavior](http://arxiv.org/abs/2612.20160v1) | Chen Yang | 2026-12-12 |
-| ["Subtask Is All You Need" (and some more): A Subtask-Conditioned Control DiT for Robot Manipulation on VLABench](http://arxiv.org/abs/2612.20742v2) | Amrit Lal Singh et al. | 2026-12-13 |
-| [360$^\circ$-JEPA: Latent Prediction Is All You Need](http://arxiv.org/abs/2612.22573v3) | Yao Zhang et al. | 2026-12-14 |
+| ["Subtask Is All You Need" (and some more): A Subtask-Conditioned Control DiT for Robot Manipulation on VLABench](http://arxiv.org/abs/2612.20742v3) | Amrit Lal Singh et al. | 2026-12-13 |
+| [360$^\circ$-JEPA: Latent Prediction Is All You Need](http://arxiv.org/abs/2612.22573v4) | Yao Zhang et al. | 2026-12-14 |
 | [Camera is All You Need: Teaching VLA Contact-rich Manipulation without Force Sensors](http://arxiv.org/abs/2612.24864v1) | Wenrui Xie et al. | 2026-12-15 |
 | [Damage Is All You Need: Mechanism-Informed Decision Optimization under Aggregate Observability in ARAM](http://arxiv.org/abs/2612.25950v1) | Shixun Ji | 2026-12-16 |
 | [Reward is All You Need for Adversarial Evaluation and Hardening of Agentic AI Systems](http://arxiv.org/abs/2612.26283v1) | Ilias Tsingenopoulos et al. | 2026-12-16 |
@@ -850,9 +850,12 @@ This repository is a list of all "all you need" papers. The list is updated dail
 | [Topology Is All You Need in Latent Spaces: Exact Predictive Shape from Hamiltonian Rollouts to Zeta Arithmetic](http://arxiv.org/abs/2612.32411v1) | Teerth Sharma et al. | 2026-12-19 |
 | [Logo Is All You Need? Shortcut Learning and Score Inflation in Preference-Tuned Video Evaluators](http://arxiv.org/abs/2612.33148v1) | Qinglin Zeng et al. | 2026-12-20 |
 | [Linear Attention Is Not All You Need: Rethinking Field Memory for Stochastic PDEs](http://arxiv.org/abs/2612.33829v1) | Bingcheng Hu et al. | 2026-12-21 |
-| [INT4 Is All You Need: A Unified Theory of Computing](http://arxiv.org/abs/2612.34098v3) | Keyao Zhang | 2026-12-21 |
-| [StreamingRUA: Physical Choices Are All You Need for Streaming Robot-Use Agents](http://arxiv.org/abs/2612.37232v1) | Ruotong Wang | 2026-12-22 |
+| [INT4 Is All You Need: A Unified Theory of Computing](http://arxiv.org/abs/2612.34098v4) | Keyao Zhang | 2026-12-21 |
+| [StreamingRUA: Physical Choices Are All You Need for Streaming Robot-Use Agents](http://arxiv.org/abs/2612.37232v2) | Ruotong Wang | 2026-12-22 |
 | [ACE Music v1 Flash: Loop Is All You Need for SOTA Music Generation](http://arxiv.org/abs/2612.40640v1) | Junmin Gong et al. | 2026-12-24 |
+| [Lookup Is Not All You Need](http://arxiv.org/abs/2612.42224v1) | Pavan Maddula | 2026-12-25 |
+| [Paidex: Dense Interaction Caption is All You Need](http://arxiv.org/abs/2612.44304v1) | Primotion Team et al. | 2026-12-28 |
+| [Gamification Is All You Need](http://arxiv.org/abs/2612.45075v1) | Bill X. Huang et al. | 2026-12-28 |
 
 
 ## FAQ
