@@ -803,7 +803,7 @@ This repository is a list of all "all you need" papers. The list is updated dail
 | [Is Success All You Need? Investigating the Impact of Input Perturbations on VLA Behaviour in Tabletop Manipulation Tasks](http://arxiv.org/abs/2610.01351v1) | Sophie Higham et al. | 2026-10-01 |
 | [Conceptizer: Next-Token Prediction Is Not All You Need](http://arxiv.org/abs/2610.33027v1) | Haoran Zheng et al. | 2026-10-11 |
 | [A Smaller Subspace is All You Need: Efficient ISAC Beamforming via Dimensionality Reduction](http://arxiv.org/abs/2610.23462v1) | Ruiqi Liu et al. | 2026-10-16 |
-| [Stable Signer V3: 4D Deformable Primitive Splatting Is All You Need for Sign Language Production](http://arxiv.org/abs/2610.24926v2) | Sen Fang et al. | 2026-10-18 |
+| [Stable Signer V3: 4D Deformable Primitive Splatting Is All You Need for Sign Language Production](http://arxiv.org/abs/2610.24926v3) | Sen Fang et al. | 2026-10-18 |
 | [A Head Camera Is (Almost) All You Need: An Electronics-Free UMI Glove Labelled and Observed by One Moving Camera](http://arxiv.org/abs/2610.27622v1) | Yosub Shin et al. | 2026-10-20 |
 | [Two $\operatorname{ReLU}$ Layers is All You Need](http://arxiv.org/abs/2610.28587v2) | Florestan Brunck et al. | 2026-10-20 |
 | [A Strong MoE Is All You Need for Process Supervision](http://arxiv.org/abs/2610.29498v1) | Guanzhi Deng et al. | 2026-10-21 |
