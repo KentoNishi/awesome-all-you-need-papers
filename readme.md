@@ -1,6 +1,6 @@
 # <a href="https://github.com/KentoNishi/awesome-all-you-need-papers">Awesome <u><strong><i>"all you need"</i></strong></u> papers</a>
 
-![Last Added](https://img.shields.io/badge/Last%20Added-2026--12--28-informational)
+![Last Added](https://img.shields.io/badge/Last%20Added-2026--12--30-informational)
 [![Update Paper List](https://github.com/KentoNishi/awesome-all-you-need-papers/actions/workflows/update.yaml/badge.svg)](https://github.com/KentoNishi/awesome-all-you-need-papers/actions/workflows/update.yaml)
 
 ## About
@@ -852,10 +852,11 @@ This repository is a list of all "all you need" papers. The list is updated dail
 | [Linear Attention Is Not All You Need: Rethinking Field Memory for Stochastic PDEs](http://arxiv.org/abs/2612.33829v1) | Bingcheng Hu et al. | 2026-12-21 |
 | [INT4 Is All You Need: A Unified Theory of Computing](http://arxiv.org/abs/2612.34098v4) | Keyao Zhang | 2026-12-21 |
 | [StreamingRUA: Physical Choices Are All You Need for Streaming Robot-Use Agents](http://arxiv.org/abs/2612.37232v2) | Ruotong Wang | 2026-12-22 |
-| [ACE Music v1 Flash: Loop Is All You Need for SOTA Music Generation](http://arxiv.org/abs/2612.40640v1) | Junmin Gong et al. | 2026-12-24 |
+| [ACE Music v1 Flash: Loop Is All You Need for SOTA Music Generation](http://arxiv.org/abs/2612.40640v2) | Junmin Gong et al. | 2026-12-24 |
 | [Lookup Is Not All You Need](http://arxiv.org/abs/2612.42224v1) | Pavan Maddula | 2026-12-25 |
 | [Paidex: Dense Interaction Caption is All You Need](http://arxiv.org/abs/2612.44304v1) | Primotion Team et al. | 2026-12-28 |
-| [Gamification Is All You Need](http://arxiv.org/abs/2612.45075v1) | Bill X. Huang et al. | 2026-12-28 |
+| [Gamification Is All You Need](http://arxiv.org/abs/2612.45075v2) | Bill X. Huang et al. | 2026-12-28 |
+| [Sleep Is All You Need](http://arxiv.org/abs/2612.48527v1) | Jiacheng Zheng | 2026-12-30 |
 
 
 ## FAQ
