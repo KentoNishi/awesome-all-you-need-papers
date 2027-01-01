@@ -687,7 +687,7 @@ This repository is a list of all "all you need" papers. The list is updated dail
 | [OffSeeker: Online Reinforcement Learning Is Not All You Need for Deep Research Agents](http://arxiv.org/abs/2601.18467v2) | Yuhang Zhou et al. | 2026-01-26 |
 | [Parametric Knowledge is Not All You Need: Toward Honest Large Language Models via Retrieval of Pretraining Data](http://arxiv.org/abs/2601.21218v2) | Christopher Adrian Kusuma et al. | 2026-01-29 |
 | [Is Softmax Loss All You Need? A Principled Analysis of Softmax-family Loss](http://arxiv.org/abs/2601.22745v1) | Yuanhao Pu et al. | 2026-01-30 |
-| [Text is All You Need for Vision-Language Model Jailbreaking](http://arxiv.org/abs/2602.00420v1) | Yihang Chen et al. | 2026-01-31 |
+| [Text is All You Need for Vision-Language Model Jailbreaking](http://arxiv.org/abs/2602.00420v2) | Yihang Chen et al. | 2026-01-31 |
 | [Oscillators Are All You Need: Irregular Time Series Modelling via Damped Harmonic Oscillators with Closed-Form Solutions](http://arxiv.org/abs/2602.12139v2) | Yashas Shende et al. | 2026-02-12 |
 | [One Good Source is All You Need: Near-Optimal Regret for Bandits under Heterogeneous Noise](http://arxiv.org/abs/2602.14474v2) | Amith Bhat et al. | 2026-02-16 |
 | [A Single Image and Multimodality Is All You Need for Novel View Synthesis](http://arxiv.org/abs/2602.17909v2) | Amirhosein Javadi et al. | 2026-02-20 |
@@ -852,7 +852,7 @@ This repository is a list of all "all you need" papers. The list is updated dail
 | [Linear Attention Is Not All You Need: Rethinking Field Memory for Stochastic PDEs](http://arxiv.org/abs/2612.33829v1) | Bingcheng Hu et al. | 2026-12-21 |
 | [INT4 Is All You Need: A Unified Theory of Computing](http://arxiv.org/abs/2612.34098v4) | Keyao Zhang | 2026-12-21 |
 | [StreamingRUA: Physical Choices Are All You Need for Streaming Robot-Use Agents](http://arxiv.org/abs/2612.37232v2) | Ruotong Wang | 2026-12-22 |
-| [ACE Music v1 Flash: Loop Is All You Need for SOTA Music Generation](http://arxiv.org/abs/2612.40640v2) | Junmin Gong et al. | 2026-12-24 |
+| [ACE Music v1 Flash: Loop Is All You Need for SOTA Music Generation](http://arxiv.org/abs/2612.40640v3) | Junmin Gong et al. | 2026-12-24 |
 | [Lookup Is Not All You Need](http://arxiv.org/abs/2612.42224v1) | Pavan Maddula | 2026-12-25 |
 | [Paidex: Dense Interaction Caption is All You Need](http://arxiv.org/abs/2612.44304v1) | Primotion Team et al. | 2026-12-28 |
 | [Gamification Is All You Need](http://arxiv.org/abs/2612.45075v2) | Bill X. Huang et al. | 2026-12-28 |
